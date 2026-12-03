@@ -33,6 +33,8 @@ const configIscrizioni = ConfigTk(
   accento: accento,
   accentoScuro: accentoScuro,
   simbolo: simboloIscrizioni,
+  logoOriginale: logoIcona,
+  avvioColorato: true,
   manifestUrl:
       'https://dl.dropboxusercontent.com/scl/fi/st1ecu78aut31pxahzt8s/tkiscrizioni-version.json?rlkey=68u56hyml7f2f0zk70vc67nfu',
   altrove: ("C'è anche per Windows e Mac", 'https://pietrodefilippis.it/software/'),
