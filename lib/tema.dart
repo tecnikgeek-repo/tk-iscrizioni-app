@@ -37,7 +37,7 @@ const configIscrizioni = ConfigTk(
   avvioColorato: true,
   manifestUrl:
       'https://dl.dropboxusercontent.com/scl/fi/st1ecu78aut31pxahzt8s/tkiscrizioni-version.json?rlkey=68u56hyml7f2f0zk70vc67nfu',
-  altrove: ("C'è anche per Windows e Mac", 'https://pietrodefilippis.it/software/'),
+  altrove: ("C'è anche per Windows, Mac e Linux", 'https://pietrodefilippis.it/software/'),
 );
 
 /// Nota sotto «I tuoi dati» in Informazioni.
